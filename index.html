@@ -5,11 +5,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>NOVA DIGITAL | Gaming Store</title>
+    <title>NOVA DIGITAL (Нова Дигитал) | Игри и подаръчни карти</title>
 
-    <meta name="description" content="NOVA DIGITAL – каталог с PC игри, подаръчни карти и дигитални продукти.">
+    <meta name="description" content="NOVA DIGITAL (Нова Дигитал) – български гейминг каталог с PC игри, подаръчни карти за Steam, PlayStation и Xbox и дигитални ключове.">
 
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
     <meta property="og:site_name" content="NOVA DIGITAL">
+    <meta property="og:title" content="NOVA DIGITAL (Нова Дигитал) | Игри и подаръчни карти">
+    <meta property="og:description" content="Разгледай гейминг каталога на NOVA DIGITAL – PC игри, подаръчни карти и дигитални ключове.">
+    <meta property="og:url" content="https://aleksandarp842-debug.github.io/">
+    <meta property="og:locale" content="bg_BG">
 
     <link rel="icon" type="image/svg+xml" href="/favicon.svg">
     <link rel="canonical" href="https://aleksandarp842-debug.github.io/">
@@ -19,7 +26,10 @@
         "@context": "https://schema.org",
         "@type": "WebSite",
         "name": "NOVA DIGITAL",
-        "url": "https://aleksandarp842-debug.github.io/"
+        "alternateName": "Нова Дигитал",
+        "url": "https://aleksandarp842-debug.github.io/",
+        "inLanguage": "bg",
+        "description": "Гейминг каталог с PC игри, подаръчни карти и дигитални ключове."
     }
     </script>
 
@@ -65,6 +75,7 @@
         }
 
         .brand-subtitle {
+            display: block;
             color: #a78bfa;
             font-size: 15px;
             font-weight: bold;
@@ -99,6 +110,11 @@
         .store-button:hover {
             background: #8b5cf6;
             transform: translateY(-3px);
+        }
+
+        .store-button:focus-visible {
+            outline: 2px solid #c4b5fd;
+            outline-offset: 5px;
         }
 
         .features {
@@ -153,6 +169,10 @@
             .store-button {
                 transition: none;
             }
+
+            .store-button:hover {
+                transform: none;
+            }
         }
     </style>
 </head>
@@ -177,14 +197,18 @@
 
         </svg>
 
-        <h1 class="brand-name">NOVA</h1>
-        <div class="brand-subtitle">DIGITAL</div>
+        <h1 class="brand-name">
+            NOVA
+            <span class="brand-subtitle">DIGITAL</span>
+        </h1>
 
         <h2>Твоят свят. Твоята игра.</h2>
 
         <p>
-            Разгледай нашия каталог с игри,
-            подаръчни карти и дигитални продукти.
+            NOVA DIGITAL (Нова Дигитал) – твоето място
+            за PC игри, подаръчни карти за Steam,
+            PlayStation и Xbox и дигитални ключове.
+            Разгледай нашия гейминг каталог.
         </p>
 
         <a class="store-button" href="/nova-digital/">
